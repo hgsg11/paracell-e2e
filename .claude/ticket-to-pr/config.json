@@ -1,0 +1,7 @@
+{
+  "verify": [
+    { "name": "test", "run": "npm test" }
+  ],
+  "baseBranch": "main",
+  "branchName": "ticket/{id}-{slug}"
+}
